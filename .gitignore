@@ -1,0 +1,26 @@
+# Dependencies
+**/node_modules/
+
+# Build outputs
+**/dist/
+**/dist-ssr/
+**/.next/
+
+# Logs
+**/logs/
+**/*.log
+
+# Environment / secrets
+**/.env
+**/.env.*
+
+# OS/editor
+**/.DS_Store
+**/Thumbs.db
+**/.idea/
+**/.vscode/
+**/*.suo
+**/*.ntvs*
+**/*.njsproj
+**/*.sln
+
